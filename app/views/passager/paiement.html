@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-blue-600">
+        <div class="w-full flex justify-between items-center px-4 py-4">
+            <a href="index.html" class="text-3xl font-bold text-white">Transport</a>
+            <a href="reserverTrajet.html" class="text-white hover:underline">Retour</a>
+        </div>
+    </nav>
+
+    <section class="w-full px-4 py-16">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl p-6">
+            <h2 class="text-3xl font-bold text-center">Paiement sécurisé</h2>
+            <p class="text-gray-500 text-center mt-2">Finalisez votre réservation en toute sécurité.</p>
+
+            <div class="mt-8 grid md:grid-cols-2 gap-6">
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg">Résumé</h3>
+                    <p class="text-gray-500 mt-2">Trajet : Dakar → Thiès</p>
+                    <p class="text-gray-500">Places : 1</p>
+                    <p class="font-semibold mt-3">Montant total : 5000 FCFA</p>
+                </div>
+
+                <form class="space-y-4">
+                    <div>
+                        <label class="block font-semibold mb-2">Nom sur la carte</label>
+                        <input type="text" placeholder="Lena Samba" class="w-full border rounded-lg p-3">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-2">Numéro de carte</label>
+                        <input type="text" placeholder="0000 0000 0000 0000" class="w-full border rounded-lg p-3">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block font-semibold mb-2">Date d’exp.</label>
+                            <input type="text" placeholder="MM/AA" class="w-full border rounded-lg p-3">
+                        </div>
+                        <div>
+                            <label class="block font-semibold mb-2">CVV</label>
+                            <input type="text" placeholder="123" class="w-full border rounded-lg p-3">
+                        </div>
+                    </div>
+                    <a href="listeResultats.html" class="block text-center bg-blue-600 text-white rounded-lg py-3 font-semibold">Payer</a>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
